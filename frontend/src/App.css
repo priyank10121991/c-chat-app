@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at top left, #e4eaff, transparent 40%),
+    radial-gradient(circle at bottom right, #e9e2ff, transparent 40%),
+    #f7f8fc;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 42px;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(30, 50, 100, 0.08);
+}
+
+.auth-logo {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #5269e8, #8659dc);
+  color: white;
+  font-size: 27px;
+  font-weight: 800;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #172033;
+}
+
+.auth-card > p {
+  color: #7b8498;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-card label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+  margin-top: 15px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #e2e6ef;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #fcfcfe;
+}
+
+.auth-card input:focus {
+  border-color: #6678e9;
+  box-shadow: 0 0 0 3px rgba(102, 120, 233, 0.1);
+}
+
+.auth-card button {
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #5269e8, #8059df);
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #7b8498;
+  margin-top: 25px;
+}
+
+.auth-footer a {
+  color: #5269e8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 24px;
+  }
+}
