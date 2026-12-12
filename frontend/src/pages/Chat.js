@@ -4,7 +4,7 @@ import { io } from "socket.io-client";
 import { useHistory } from "react-router-dom";
 import "./Chat.css";
 
-const ENDPOINT = "http://localhost:8000";
+const ENDPOINT = process.env.REACT_APP_API_URL;
 
 const Chat = () => {
   const history = useHistory();
