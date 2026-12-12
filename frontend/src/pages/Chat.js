@@ -19,7 +19,9 @@ const Chat = () => {
   const bottomRef = useRef(null);
 
   useEffect(() => {
-    if (!user || !localStorage.getItem("token")) {
+    const currentUser = JSON.parse(localStorage.getItem("user") || "null");
+
+    if (!currentUser || !localStorage.getItem("token")) {
       history.replace("/login");
       return;
     }
@@ -31,7 +33,7 @@ const Chat = () => {
       setConnected(true);
 
       socket.emit("joined", {
-        user: user.name
+        user: currentUser.name
       });
     });
 
@@ -60,7 +62,7 @@ const Chat = () => {
       socketRef.current = null;
     };
 
-  }, [history, user?.name]);
+  }, [history]);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({
